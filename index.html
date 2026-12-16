@@ -11,7 +11,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Playfair+Display:ital,wght@1,400;1,500&family=Jost:wght@400;500;600&family=Mrs+Saint+Delafield&display=swap"
+      href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Playfair+Display:ital,wght@1,400;1,500&family=Jost:wght@400;500;600&family=Patrick+Hand&display=swap"
       rel="stylesheet"
     />
 
@@ -25,7 +25,7 @@
         --italic: "Playfair Display", Georgia, serif;
         --serif: "DM Serif Display", Georgia, serif;
         --sans: "Jost", "Helvetica Neue", Arial, sans-serif;
-        --hand: "Mrs Saint Delafield", "Brush Script MT", cursive;
+        --hand: "Patrick Hand", "Brush Script MT", cursive;
         --pad: clamp(1.25rem, 5vw, 4rem);
         color-scheme: light;
         box-sizing: border-box;
@@ -357,11 +357,11 @@
         z-index: 2;
       }
       .hand {
-        font: clamp(3.2rem, 8vw, 6rem) / 0.8 var(--hand);
+        font: clamp(3.2rem, 8vw, 6rem) / 1 var(--hand);
         color: var(--burgundy);
         display: block;
-        transform: rotate(-5deg);
-        margin-bottom: -0.3em;
+        transform: rotate(-3deg);
+        margin-bottom: -0.15em;
         margin-left: 0.2em;
       }
       h1 {
@@ -1488,7 +1488,7 @@
       @media (min-width: 821px) {
         #home { min-height: 0; padding-block: 5.5rem 2rem; }
         h1 { font-size: clamp(3.5rem, min(11vw, 17vh), 9rem); }
-        .hand { font-size: clamp(2.6rem, 9vh, 4.5rem); margin-bottom: -0.1em; }
+        .hand { font-size: clamp(2.6rem, 9vh, 4.5rem); line-height: 1; margin-bottom: 0.15em; }
         .role { margin-top: 1rem; }
         .tag { margin: 0.4rem 0 1rem; font-size: 1.05rem; }
         .btn { padding-block: 0.75rem; }
@@ -1733,6 +1733,7 @@
         document.body.prepend(d);
         document.body.classList.add("has-img");
         if (!BG_SHOW_DOODLES) document.body.classList.add("no-doodles");
+        
       })();
 
       /* Easy-to-edit list. One format for everything: put a photo OR a video in  src.
@@ -1745,12 +1746,12 @@
         { title: "Identity systems", cat: "Brand Identity", t: "t2", g: "&", src: "photos/blood donor.png", ratio: "4:5" },
         { title: "Type explorations", cat: "Typography", t: "t3", g: "Rg", src: "", ratio: "" },
         { title: "Motion pieces", cat: "Motion Graphics", t: "t4", g: "▶", src: "", ratio: "" },
-        { title: "Feed & story design", cat: "Social Media", t: "t5", g: "@", src: "", ratio: "" },
+        { title: "Feed & story design", cat: "Social Media", t: "t5", g: "@", src: "photos/karustuti feed.png", ratio: "3:4" },
         { title: "Event promos", cat: "Video Editing", t: "t2", g: "▶", src: "", ratio: "" },
         { title: "Poster design", cat: "Graphic Design", t: "t1", g: "Ag", src: "photos/event posters.png", ratio: "3:4" },
-        { title: "Highlight reels", cat: "Video Editing", t: "t4", g: "▶", src: "", ratio: "" },
+        { title: "Highlight reels", cat: "Video Editing", t: "t4", g: "▶", src: "videos/karustuti2.mp4", ratio: "9:16" },
         { title: "Storyboards", cat: "Visual Storytelling", t: "t5", g: "✶", src: "", ratio: "" },
-        { title: "Short-form reels", cat: "Social Media", t: "t3", g: "▶", src: "", ratio: "" },
+        { title: "Short-form reels", cat: "Social Media", t: "t3", g: "▶", src: "videos/If sot was a person Part 1.mp4", ratio: "9:16" },
         { title: "Product videos", cat: "Video Editing", t: "t1", g: "▶", src: "", ratio: "" },
         { title: "Explainer videos", cat: "Motion Graphics", t: "t2", g: "▶", src: "", ratio: "" },
         { title: "Invitation card", cat: "Card Designing", t: "t5", g: "▶", src: "photos/invitation card.png", ratio: "5:4" },
